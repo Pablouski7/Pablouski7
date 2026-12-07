@@ -31,10 +31,11 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 📂 Created branch `feature/style-mobile-integration` in [Pablouski7/obsidian-open-in-webviewer](https://github.com/Pablouski7/obsidian-open-in-webviewer)
-2. 🔨 Pushed 2 commits to `main` in [Pablouski7/obsidian-open-in-webviewer](https://github.com/Pablouski7/obsidian-open-in-webviewer)
-3. 🔀 Merged PR []() in [Pablouski7/obsidian-open-in-webviewer](https://github.com/Pablouski7/obsidian-open-in-webviewer)
-4. 🔀 Opened PR []() in [Pablouski7/obsidian-open-in-webviewer](https://github.com/Pablouski7/obsidian-open-in-webviewer)
+1. 📂 Created branch `panel-canton-semana` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+2. 🔨 Pushed 4 commits to `entrega` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+3. 🔨 Pushed 6 commits to `main` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+4. 🔀 Merged PR []() in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+5. 🔀 Opened PR []() in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
 <!--END_SECTION:activity-->
 
 ---
