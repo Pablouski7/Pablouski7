@@ -31,11 +31,11 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 📂 Created branch `panel-canton-semana` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
-2. 🔨 Pushed 4 commits to `entrega` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
-3. 🔨 Pushed 6 commits to `main` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
-4. 🔀 Merged PR []() in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
-5. 🔀 Opened PR []() in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+1. 🔨 Pushed 1 commit to `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
+2. 📂 Created branch `panel-canton-semana` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+3. 🔨 Pushed 4 commits to `entrega` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+4. 🔨 Pushed 6 commits to `main` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+5. 🔀 Merged PR []() in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
 <!--END_SECTION:activity-->
 
 ---
