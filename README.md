@@ -31,11 +31,11 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🔨 Pushed 1 commit to `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
-2. 📂 Created branch `panel-canton-semana` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
-3. 🔨 Pushed 4 commits to `entrega` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
-4. 🔨 Pushed 6 commits to `main` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
-5. 🔀 Merged PR []() in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+1. 🔨 Pushed 7 commits to `main` in [Pablouski7/usfq-mlops-taller2](https://github.com/Pablouski7/usfq-mlops-taller2)
+2. 📂 Created branch `feat/historico-2010-2023` in [Pablouski7/usfq-mlops-taller2](https://github.com/Pablouski7/usfq-mlops-taller2)
+3. 🔨 Pushed 1 commit to `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
+4. 📂 Created branch `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
+5. 📂 Created branch `main` in [Pablouski7/usfq-mlops-taller2](https://github.com/Pablouski7/usfq-mlops-taller2)
 <!--END_SECTION:activity-->
 
 ---
