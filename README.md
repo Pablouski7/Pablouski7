@@ -31,11 +31,11 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🔨 Pushed 2 commits to `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
-2. 🔨 Pushed 1 commit to `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
-3. 🔨 Pushed 7 commits to `main` in [Pablouski7/usfq-mlops-taller2](https://github.com/Pablouski7/usfq-mlops-taller2)
-4. 📂 Created branch `feat/historico-2010-2023` in [Pablouski7/usfq-mlops-taller2](https://github.com/Pablouski7/usfq-mlops-taller2)
-5. 📂 Created branch `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
+1. 🔨 Pushed 1 commit to `main` in [Pablouski7/usfq-mlops-taller2](https://github.com/Pablouski7/usfq-mlops-taller2)
+2. 🔨 Pushed 1 commit to `taller1-camino-b` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+3. 📂 Created branch `taller1-camino-b` in [Pablouski7/usfq-mlops-taller1](https://github.com/Pablouski7/usfq-mlops-taller1)
+4. 🔨 Pushed 1 commit to `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
+5. 🔨 Pushed 2 commits to `main` in [Pablouski7/usfq-mlops-taller3](https://github.com/Pablouski7/usfq-mlops-taller3)
 <!--END_SECTION:activity-->
 
 ---
